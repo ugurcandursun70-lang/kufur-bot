@@ -1,0 +1,10 @@
+{
+  "name": "jubbio-bot",
+  "version": "1.0.0",
+  "main": "bot.js",
+  "dependencies": {
+    "express": "^5.2.1",
+    "puppeteer": "^24.40.0",
+    "ws": "^8.0.0"
+  }
+}
